@@ -144,7 +144,7 @@ _Texture by dandmaster1_
 * Attacks:
   * Green applies a poison effect with its melee attack
   * Red applies fire with its melee attack
-  * Brown applies 
+  * Brown applies a hunger effect with its melee attack
 * Spawns: in most overworld biomes and the nether
   * Only spawns at night
 * Snakeskin (used for potion of mirroring and healing rod), snake fangs (used for poison arrows)
@@ -355,32 +355,97 @@ _Textures by Beau The Moose_
   * Spits three balls of venom that apply poison to the player
   * Melee attack when venom spit is on cooldown
 * Spawns: in pyramid-shaped pits found half-buried in the jungle
-* Drops: snakeskin (used to make Healing Rod and Potion of Mirroring)
+* Drops: snakeskin (used for Healing Rod and Potion of Mirroring)
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/python.png)
 
 [Return to top](#creature-list)
 
 ## Satyr
+* (Neutral until attacked) Fun-loving goatmen of the forest
+* 24 health, 2 attack
+* 24% chance to spawn as a Shaman
+* Satyrs will go to, light, and dance around campfires while playing their panflute. This includes soul campfires
+* Satyrs will alert any nearby Shamans when they are attacked
+* Attacks:
+  * The Satyr Shaman can play its panflute to summon 3 angry wolves
+  * Other satyrs use a melee attack
+* Spawns: in Satyr camps around a campfire
+* Drops: wild rose, sweet berries, panflute
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/satyrs.png)
 
 [Return to top](#creature-list)
 
 ## Shade
+* (Hostile) Spirit of the deceased
+* 12 health, 0.1 attack
+* Loosely inspired by Hollow Knight
+* Attacks:
+  * If the player has any experience, the Shade will steal up to 10 experience each attack
+  * If the player has no experience, the Shade will apply a wither effect for 4 seconds
+* Spawns:
+  * Any time a player dies, with about half of the player's experience
+  * In all biomes, very rarely
+* Drops: all the experience it has stolen
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/shade.png)
 
 [Return to top](#creature-list)
 
 ## Siren
+* (Hostile) half-fish, half-woman who lures players in to eat them
+* 24 health, 3 attack
+* Attacks:
+  * Charms the player by singing
+  * While charmed, players within 24 blocks are forced to move toward the siren.
+  * While charming, the Siren's attack damage is multiplied by 200%
+* Spawns: in ocean areas
+* Drops: pufferfish
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/siren.png)
 
 [Return to top](#creature-list)
 
 ## Sparti
+* (Passive/Hostile) Skeleton warriors who will defend you to their last breath
+* 54 health, 2 attack
+* Sparti always spawn with an iron sword
+* Sparti will follow their owner and attack any mobs that iron golems attack
+* The armor that Sparti wear is purely decorational
+* Spawns: when a player throws a Dragon Tooth at the ground
+* Drops: none
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/sparti.png)
 
 [Return to top](#creature-list)
 
 ## Talos
+* (Boss) Brass automaton that exists only to destroy
+* 150 health, 9 attack
+* Resists 62% of damage
+* Hostile toward iron golems
+* Does not wander around (only moves when attacking)
+* The spawn animation was made in less than an hour using [math](https://github.com/skyjay1/GreekFantasy/blob/master/src/main/java/greekfantasy/client/render/model/TalosModel.java#L125-L133)
+* Attacks:
+  * Arrow barrage for 4 seconds
+  * Melee attack when arrow barrage is on cooldown
+* Spawns: when a player places an ichor-infused block on top of a 3x2 of gold blocks
+* Drops: gold, arrows, Talos Heart (used for Palladium), ichor (used for Ambrosia, Thunderbolt, ichor-infused block)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/talos1.png)
 
 [Return to top](#creature-list)
 
 ## Unicorn
+* (Passive) Magical horse with a single white horn
+* Average 28 more health than a horse
+* Immune to all negative potion effects
+* Runs away from players who are not sneaking
+* Only players holding a golden bridle can attempt to ride and tame a unicorn
+* Spawns: in plains areas
+* Drops: unicorn horn (used to heal from negative potion effects)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/unicorn.png)
 
 [Return to top](#creature-list)
