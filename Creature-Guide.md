@@ -55,6 +55,7 @@ _Texture by dandmaster1_
 ## Centaur
 * (Neutral until attacked) Half-men, half-horse
 * 34 health, 4 attack
+* Seven variants: Black, Brown, Chestnut, Creamy, Dark Brown, Gray, White
 * Centaurs have a 66% chance to spawn with a bow and quiver
 * Attacks: with a bow if it has one, otherwise with melee
 * Spawns: in plains and taiga areas
@@ -82,6 +83,7 @@ _Texture by dandmaster1_
 ## Cerberus
 * (Boss) The three-headed hound of the underworld
 * 120 health, 8 attack
+* The Cerberus head can be worn over the player's head
 * Attacks:
   * Summons an Orthus with a temporary lifespan and no drops
   * Breathes fire
@@ -124,6 +126,7 @@ _Texture by dandmaster1_
 * (Hostile) Bull-headed centaurs
 * 22 health, 4 attack
 * Hostile toward centaurs
+* Seven variants: Black, Brown, Chestnut, Creamy, Dark Brown, Gray, White
 * Cyprians have a 66% chance to spawn with a bow and quiver
 * Attacks: with a bow if it has one, otherwise with melee
 * Spawns: plains and taiga areas
@@ -217,6 +220,7 @@ _Textures by Beau The Moose_
 * (Boss) Three-headed gigante whose only passion is his herd of Mad Cows
 * 160 health, 5 attack
 * Hostile toward players and iron golems
+* Resists 60% of damage
 * Attacks:
   * Smashes its club to break blocks in front of it and damage nearby creatures
   * Uses its horn to summon a Mad Cow that will attack the player
@@ -244,6 +248,7 @@ _Textures by Beau The Moose_
 * Approximately 5 blocks tall
 * Resists 40% of damage
 * 25% chance to spawn with a wooden club; 25% chance to spawn with a stone club; 50% chance to spawn without a club
+* The Gigante head can be worn over the players head
 * Attacks: hits the player with high knockback
 * Spawns: in mountain areas
 * Drops: gigante head
@@ -256,12 +261,14 @@ _Textures by Beau The Moose_
 * Cursed snake-women with terrifying features
 * 24 health, 2 attack
 * Looking a gorgon in the face will paralyze the player. When paralyzed, players are unable to move, jump, or use items
+* Immune to damage from other Gorgons
 * Gorgons have a 0.8% chance to spawn as a Medusa
   * Medusa has 84 health, 4 attack, and +8% move speed
   * Medusa spawns with a bow
   * Looking a Medusa in the face will apply a wither effect
 * Attacks: with a bow if it has one, otherwise with melee
 * Spawns: in most overworld biomes
+  * Only spawns at night
 * Drops: snakeskin (used for the Healing Rod), snake fang (used for poison tipped arrows)
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/gorgons.png)
@@ -269,26 +276,88 @@ _Textures by Beau The Moose_
 [Return to top](#creature-list)
 
 ## Harpy
+* (Hostile) half-bird, half-woman scourge of the skies
+* 24 health, 3 attack
+* Has the ability to fly
+* Usually returns to its nest after a fight
+* Attacks: scratches the player with its claws
+* Spawns: in harpy nests found in most overworld biomes, and sometimes in desert areas
+* Drops: feathers, magic feathers (used for the Bag of Wind and Winged Sandals)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/harpies.png)
 
 [Return to top](#creature-list)
 
 ## Mad Cow
+* (Hostile) identical to a regular cow except for the part where it tries to eat you
+* 10 health, 1 attack
+* Has deranged red eyes
+* Spends most of its time running aimlessly until it starves to death
+* Attacks: hits the player for a small amount of damage
+* Spawns: in most overworld biomes, and when summoned by the Geryon
+* Drops: beef, leather
 
 [Return to top](#creature-list)
 
 ## Minotaur
+* (Hostile) Half-men, half bull creatures that charge on sight
+* 24 health, 3.5 attack
+* Attacks:
+  * Charges toward the player when the player is more than 2.5 blocks away and in direct line of sight
+    * The charge is preceded by 2 seconds of stomping
+    * If the minotaur charge is successful, the player is stunned and cannot move, jump, or use items
+    * If the minotaur misses its charge attack, the minotaur is stunned for a short time
+    * The minotaur's attack damage and knockback are multiplied by 250% while charging
+    * The minotaur will aim for a spot up to 4 blocks behind the player
+  * Melee attack when the charge is on cooldown
+* Spawns: in most overworld biomes
+  * Only spawns at night
+* Drops: leather, horn (used for Ambrosia)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/minotaur.png)
 
 [Return to top](#creature-list)
 
 ## Naiad
+* (Neutral until attacked) Gentle protectors of the rivers and oceans
+* 24 health, 3 attack
+* Hostile toward drowned zombies
+* Two variants: Ocean and River
+  * Ocean Naiads have a 25% chance to spawn with a trident
+  * River Naiads have a 14% chance to spawn with a trident
+* Immune to damage from other Naiads
+* Resists 40% of damage from undead creatures
+* Attacks: with a trident if it has one, otherwise melee
+* Drops: cod, prismarine
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/naiads.png)
 
 [Return to top](#creature-list)
 
 ## Orthus
+* (Hostile) Two-headed dog from the underworld
+* 24 health, 4 attack
+* Its four red eyes glow in the dark
+* The orthus head can be worn on top of the player's head
+* Attacks: jumps toward players to bite them
+* Spawns: in the nether
+* Drops: dog claw (used for Sharpness enchantment), orthus head (used to summon Cerberus)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/orthus.png)
 
 [Return to top](#creature-list)
 
 ## Python
+* (Miniboss) Huge, venomous snake of lore
+* 70 health, 4.5 attack
+* This creature should really be called the Viper or the Cobra (because those are venomous; constrictors are not), but Python sounded cooler
+* Attacks:
+  * Spits three balls of venom that apply poison to the player
+  * Melee attack when venom spit is on cooldown
+* Spawns: in pyramid-shaped pits found half-buried in the jungle
+* Drops: snakeskin (used to make Healing Rod and Potion of Mirroring)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/python.png)
 
 [Return to top](#creature-list)
 
