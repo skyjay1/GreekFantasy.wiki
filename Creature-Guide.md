@@ -1,0 +1,317 @@
+# Creature List
+The _Greek Fantasy_ mod adds dozens of interesting creatures to your world. See below for a complete list:
+* [Ara](#ara)
+* [Arion](#arion)
+* [Centaur](#centaur)
+* [Cerastes](#cerastes)
+* [Cerberus (Boss)](#cerberus)
+* [Charybdis (Miniboss)](#charybdis)
+* [Cyclopes](#cyclopes)
+* [Cyprian](#cyprian)
+* [Drakaina](#drakaina)
+* [Dryad](#dryad)
+* [Elpis](#elpis)
+* [Empusa](#empusa)
+* [Fury](#fury)
+* [Geryon (Boss)](#geryon)
+* [Giant Boar (Miniboss)](#giant-boar)
+* [Gigante](#gigante)
+* [Gorgon](#gorgon)
+* [Harpy](#harpy)
+* [Mad Cow](#mad-cow)
+* [Minotaur](#minotaur)
+* [Naiad](#naiad)
+* [Orthus](#orthus)
+* [Python (Miniboss)](#python)
+* [Satyr](#satyr)
+* [Shade](#shade)
+* [Siren](#siren)
+* [Sparti](#sparti)
+* [Talos (Boss)](#talos)
+* [Unicorn](#unicorn)
+
+## Ara
+* (Neutral until attacked) Women cursed to have their hearts turn to flint
+* 24 health, 2.5 attack
+* Attacks: equips a flint knife and calls other nearby Aras to its aid
+* Spawns: in Ara Tents made of grey and white wool. These tents sometimes have a chest.
+* Drops: flint, flint knife
+
+![Ara](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/ara.png)
+
+[Return to top](#creature-list)
+
+## Arion
+* (Passive) A golden horse that is incredibly fast
+* Average 30 more health than a horse
+* Healed with gold items (see item tag `arion_food`)
+* Spawns: when a tamed horse is given an enchanted golden apple
+* Drops: none (WIP)
+
+_Texture by dandmaster1_
+
+[Return to top](#creature-list)
+
+## Centaur
+* (Neutral until attacked) Half-men, half-horse
+* 34 health, 4 attack
+* Centaurs have a 66% chance to spawn with a bow and quiver
+* Attacks: with a bow if it has one, otherwise with melee
+* Spawns: in plains and taiga areas
+* Drops: leather, arrows
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/centaurs.png)
+
+[Return to top](#creature-list)
+
+## Cerastes
+* (Hostile) Horned vipers
+* 24 health, 1 attack
+* Can be tamed with rabbit meat (see item tag `cerastes_food`)
+* Hostile towards players and rabbits at a range
+* Hostile toward anything that touches it
+* Hides in the sand so only its horns are visible
+* Attacks: rushes toward the player and bites them, applying a poison effect
+* Spawns: in the desert and other sandy areas
+* Drops: horns (used for Ambrosia), snake fang (used for poison-tipped arrows)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/cerastes2.png)
+
+[Return to top](#creature-list)
+
+## Cerberus
+* (Boss) The three-headed hound of the underworld
+* 120 health, 8 attack
+* Attacks:
+  * Summons an Orthus with a temporary lifespan and no drops
+  * Breathes fire
+* Spawns: when an Orthus head is dropped into a 2x2 of lava surrounded by a 4x4 of blackstone (see block tag `valid_cerberus_frame`)
+  * The lava will turn to magma
+  * The corner blocks are optional
+* Drops: cerberus head, fiery hide (used for the Helm of Darkness)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/cerberus.png)
+
+[Return to top](#creature-list)
+
+## Charybdis
+* (Miniboss) Whirlpool monster of the deep sea
+* 160 health, 4.5 attack
+* Attacks:
+  * Attracts and swirls any nearby creatures that are in the water. Players in boats are not affected
+  * Throws nearby creatures upward and damages boats
+* Spawns: in ocean areas
+* Drops: treasure chest loot, conch (used for the Bag of Wind)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/charybdis.png)
+
+[Return to top](#creature-list)
+
+## Cyclopes
+* (Hostile) One-eyed monsters that are slightly bigger than the player
+* 36 health, 6 attack
+* 25% chance to spawn with a wooden club; 25% chance to spawn with a stone club; 50% chance to spawn without a club
+* Runs away from creatures that are named "Nobody"
+* Attacks: hits the player with high knockback
+* Spawns: in mountain areas
+* Drops: styxian shard (used for the Helm of Darkness)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/cyclopes.png)
+
+[Return to top](#creature-list)
+
+## Cyprian
+* (Hostile) Bull-headed centaurs
+* 22 health, 4 attack
+* Hostile toward centaurs
+* Cyprians have a 66% chance to spawn with a bow and quiver
+* Attacks: with a bow if it has one, otherwise with melee
+* Spawns: plains and taiga areas
+  * Only spawns at night
+* Drops: leather, arrows, horn (used for Ambrosia)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/cyprian.png)
+
+[Return to top](#creature-list)
+
+## Drakaina
+* (Hostile) Snake monsters
+  * Three variants: green, red, and brown
+* 24 health, 2.5 attack
+* Attacks:
+  * Green applies a poison effect with its melee attack
+  * Red applies fire with its melee attack
+  * Brown applies 
+* Spawns: in most overworld biomes and the nether
+  * Only spawns at night
+* Snakeskin (used for potion of mirroring and healing rod), snake fangs (used for poison arrows)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/drakainas.png)
+
+_Textures by dandmaster1 and Beau The Moose_
+
+[Return to top](#creature-list)
+
+## Dryad
+* (Neutral) Spirits of the trees and protectors of nature
+* 24 health, 3 attack
+* Neutral until attacked or until a player breaks a tree of the same type as the dryad
+* Seven variants: Acacia, Birch, Dark Oak, Jungle, Oak, Olive, and Spruce
+* Hides inside trees of its type
+* Has a short anger timer (stops targeting the player after about 10 seconds)
+* Attacks: hits the player for a small amount of damage
+* Spawns: in most overworld biomes
+* Drops: saplings, leaves, sticks
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/dryad3.png)
+
+_Textures by Beau The Moose_
+
+[Return to top](#creature-list)
+
+## Elpis
+* (Passive) Spirit of hope
+* 24 health
+* Trades with the player
+  * The player can give the Elpis a diamond (see item tag `elpis_trade`)
+  * The Elpis will give the player ichor, then disappear
+* Has the ability to fly
+* Spawns: 60% chance to appear after opening a Mysterious Box
+* Drops: none
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/elpis.png)
+
+[Return to top](#creature-list)
+
+## Empusa
+* (Hostile) Vampiric demon
+* 24 health, 3 attack
+* Attacks:
+  * Lifesteal (indicated by particle beam) when the player is within 6 blocks and in direct line of sight
+    * This attack heals the empusa for 150% of the damage dealt
+  * Melee attack when lifesteal is on cooldown
+* Spawns: in most overworld biomes
+  * Only spawns at night. Dies during the day.
+* Drops: none (WIP)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/empusa.png)
+
+[Return to top](#creature-list)
+
+## Fury
+* (Hostile) imp-like harbringers of doom
+* 24 health, 3.5 attack
+* Has the ability to fly
+* When aggressive, its hair transforms into writhing black snakes
+* Attacks:
+  * Shoots curses at the player. Curses apply a negative potion effect at random
+  * Melee attack when Curse is on cooldown
+* Spawns: in the nether
+* Drops: none (WIP)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/fury.png)
+
+[Return to top](#creature-list)
+
+## Geryon
+* (Boss) Three-headed gigante whose only passion is his herd of Mad Cows
+* 160 health, 5 attack
+* Hostile toward players and iron golems
+* Attacks:
+  * Smashes its club to break blocks in front of it and damage nearby creatures
+  * Uses its horn to summon a Mad Cow that will attack the player
+* Spawns: when a cow is killed by a player within 2 blocks of 3 gigante heads. There cannot be any blocks that are tagged in `wither_immune` in the area it will spawn.
+* Drops: diamonds, netherite scrap, Club of Smashing, Shield of Mirroring
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/geryon.png)
+
+[Return to top](#creature-list)
+
+## Giant Boar
+* (Miniboss) Hoglin on steroids
+* 80 health, 6 attack
+* Attacks: hits the player with high knockback
+* Spawns: when a hoglin is given a poisonous potato _outside of the nether_ (see item tag `giant_boar_trigger`)
+* Drops: porkchops, boar ear (used for Wand of the Swine and Potion of the Swine), boar tusk (used for Ivory Sword)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/giant_boar.png)
+
+[Return to top](#creature-list)
+
+## Gigante
+* (Neutral until attacked) the original giants
+* 100 health, 5.5 attack
+* Approximately 5 blocks tall
+* Resists 40% of damage
+* 25% chance to spawn with a wooden club; 25% chance to spawn with a stone club; 50% chance to spawn without a club
+* Attacks: hits the player with high knockback
+* Spawns: in mountain areas
+* Drops: gigante head
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/gigante.png)
+
+[Return to top](#creature-list)
+
+## Gorgon
+* Cursed snake-women with terrifying features
+* 24 health, 2 attack
+* Looking a gorgon in the face will paralyze the player. When paralyzed, players are unable to move, jump, or use items
+* Gorgons have a 0.8% chance to spawn as a Medusa
+  * Medusa has 84 health, 4 attack, and +8% move speed
+  * Medusa spawns with a bow
+  * Looking a Medusa in the face will apply a wither effect
+* Attacks: with a bow if it has one, otherwise with melee
+* Spawns: in most overworld biomes
+* Drops: snakeskin (used for the Healing Rod), snake fang (used for poison tipped arrows)
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/gorgons.png)
+
+[Return to top](#creature-list)
+
+## Harpy
+
+[Return to top](#creature-list)
+
+## Mad Cow
+
+[Return to top](#creature-list)
+
+## Minotaur
+
+[Return to top](#creature-list)
+
+## Naiad
+
+[Return to top](#creature-list)
+
+## Orthus
+
+[Return to top](#creature-list)
+
+## Python
+
+[Return to top](#creature-list)
+
+## Satyr
+
+[Return to top](#creature-list)
+
+## Shade
+
+[Return to top](#creature-list)
+
+## Siren
+
+[Return to top](#creature-list)
+
+## Sparti
+
+[Return to top](#creature-list)
+
+## Talos
+
+[Return to top](#creature-list)
+
+## Unicorn
+
+[Return to top](#creature-list)
