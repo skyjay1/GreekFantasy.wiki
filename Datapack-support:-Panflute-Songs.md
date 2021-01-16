@@ -43,3 +43,5 @@ Here is a full example of a valid song JSON, this one located at `data/greekfant
   ]
 }
 ```
+## Resources
+* [Note Block - Official Minecraft Wiki](https://minecraft.gamepedia.com/Note_Block#Notes)
