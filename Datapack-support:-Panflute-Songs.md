@@ -13,7 +13,7 @@ Users can change or add their own panflute songs using datapacks. This is done b
 
 ## Speed
 `interval` (number) the number of ticks between playing each note
-* Example: `"interval": 5` (results in 5/20=4 notes per second)
+* Example: `"interval": 5` (results in 20/5=4 notes per second)
 
 ## Length
 `length` (number): the number of notes in the song. If either of the note arrays is shorter than this number, no notes will be played.
@@ -47,3 +47,5 @@ Here is a full example of a valid song JSON, this one located at `data/greekfant
 * [Note Block - Official Minecraft Wiki](https://minecraft.gamepedia.com/Note_Block#Notes)
 
 ![](https://static.wikia.nocookie.net/minecraft_gamepedia/images/b/bd/Noteblock_reference.png/revision/latest/scale-to-width-down/720?cb=20170731114147)
+
+_Note: The lowest F# (0) cannot be played because 0 is interpreted as "no note"_
