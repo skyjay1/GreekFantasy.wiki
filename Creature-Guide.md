@@ -29,6 +29,7 @@ The _Greek Fantasy_ mod adds dozens of interesting creatures to your world. See 
 * [Sparti](#sparti)
 * [Talos (Boss)](#talos)
 * [Unicorn](#unicorn)
+* [Whirl](#whirl)
 
 ## Ara
 * (Neutral until attacked) Women cursed to have their hearts turn to flint
@@ -102,7 +103,7 @@ _Texture by dandmaster1_
 * Attacks:
   * Attracts and swirls any nearby creatures that are in the water. Players in boats are not affected
   * Throws nearby creatures upward and damages boats
-* Spawns: in ocean areas
+* Spawns: when feeding a Heart of the Sea to a [Whirl](#whirl)
 * Drops: treasure chest loot, conch (used for the Bag of Wind)
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/charybdis.png)
@@ -447,5 +448,14 @@ _Textures by Beau The Moose_
 * Drops: unicorn horn (used to heal from negative potion effects)
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/unicorn.png)
+
+## Unicorn
+* (Passive) Mystical water spirit
+* Attracts and eats dropped items within 9 blocks
+* Feed it a Heart of the Sea to summon the [Charybdis](#charybdis)
+* Spawns: in oceans
+* Drops: nothing
+
+![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/whirl.png)
 
 [Return to top](#creature-list)
