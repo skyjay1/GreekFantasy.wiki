@@ -449,7 +449,9 @@ _Textures by Beau The Moose_
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/unicorn.png)
 
-## Unicorn
+[Return to top](#creature-list)
+
+## Whirl
 * (Passive) Mystical water spirit
 * Attracts and eats dropped items within 9 blocks
 * Feed it a Heart of the Sea to summon the [Charybdis](#charybdis)
