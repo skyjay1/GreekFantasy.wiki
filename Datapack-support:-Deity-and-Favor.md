@@ -41,7 +41,7 @@ Each of the gods can be fully customized! Users can tweak each deity and the man
    * `mincooldown` (number): the minimum number of ticks to wait after choosing this effect before choosing another effect
  * Depending on the effect, you must specify _one_ of the following tags:
    * `potion` (potion effect instance): a potion effect to give to the player
-     * ~~`Id` (number): the byte id of the potion effect~~ Deprecated; use `Potion` instead
+     * ~~`Id` (number): the byte id of the potion effect~~ _Deprecated; use `Potion` instead_
      * `Potion` ("modid:potionname"): the potion effect
      * `Amplifier` (number): the potion effect level
      * `Duration` (number): the length of the potion effect in ticks
@@ -111,7 +111,7 @@ Each of the gods can be fully customized! Users can tweak each deity and the man
        * `"entity_killed_player"`: triggered when an entity kills the player
        * `"player_hurt_entity"`: triggered when a player hurts an entity
        * `"player_killed_entity"`: triggered when a player kills an entity
-     * `data` ("modid:name"): the registry ID of whatever the trigger type expects. For instance, using the trigger type '"break_block"` requires that `data` is given a block id in the form of `"modid:block_name"`
+     * `data` ("modid:name"): the registry ID of whatever the trigger type expects. For instance, using the trigger type `"break_block"` requires that `data` is given a block id in the form of `"modid:block_name"`
    * `chance` (number): the base percent chance that this effect will be chosen when the trigger condition is met
    * `level_multiplier` (number): the additional percent chance per level. The final chance will be `chance+(level*level_multiplier)`
    * `effect`: the effect to give the player (see [Favor Effects](#favor-effects))
@@ -165,7 +165,7 @@ Here is a full example of a valid deity json, this one located at `data\greekfan
   "effects": [
     {
       "potion": {
-        "Id": 15,
+        "Potion": "minecraft:blindness",
         "Amplifier": 0,
         "Duration": 600
       },
