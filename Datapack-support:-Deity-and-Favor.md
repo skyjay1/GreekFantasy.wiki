@@ -1,4 +1,4 @@
-# Introduction
+# Deity
 Each of the gods can be fully customized! Users can tweak each deity and the manner in which players earn favor by using a datapack. This is done by providing a datapack with customized JSON files for each deity. The JSON file must specify:
 
 ## Deity name
@@ -149,7 +149,7 @@ Example:
 * Example: `"minecraft:diamond": 20`
 
 ## Example deity JSON
-Here is a full example of a valid deity json, this one located at `data\greekfantasy\deity\hades.json`
+Here is a full example of a valid deity json, this one located at `data/greekfantasy/deity/hades.json`
 ```
 {
   "name": "greekfantasy:hades",
@@ -243,3 +243,67 @@ Here is a full example of a valid deity json, this one located at `data\greekfan
 }
 ```
 Please note that dynamically created deities are not currently supported. Users can only customize the existing deity files.
+
+# Favor
+Most of the favor settings are specified in the individual deity JSON files. Some settings can be tweaked in other ways.
+
+## Config
+The config file determines the following:
+* Whether favor depletes (tends toward zero) over time
+* How quickly favor depletes 
+
+## Deity Favor Target Map
+The favor target map is located at `data/greekfantasy/deity_favor_target_map/deity_favor_target_map.json`. Datapacks can provide their own implementation of this file. The format is as follows:
+
+`favor_target_map`: a list of mobs and some information about when they are hostile toward players
+* `"modid:entityname"`: the name of the mob. Only living entities are allowed here.
+ * `deity` ("modid:deityname"): the namespaced id of the deity
+ * `minlevel` (number): the lowest level of favor that will cause the mob to be hostile
+ * `maxlevel` (number): the highest level of favor that will cause the mob to be hostile
+* Notes:
+ * If a mob is normally hostile, including it in this list will cause it to be neutral when the player has a favor level outside of the given bounds
+ * If a mob is normally neutral, including it in this list will cause it to be hostile when the player has a favor level inside the given bounds
+ * If a mob is normally passive, including it in this list will do nothing.
+* Example:
+```
+"minecraft:silverfish": {
+  "deity": "greekfantasy:hades",
+  "minlevel": -10,
+  "maxlevel": 6
+}
+```
+The above example causes silverfish to _only_ be hostile when the player has a favor level with Hades of -10 to 6 (inclusive). When the player has a favor level with Hades of 7 or higher, silverfish will be neutral until attacked.
+
+### Example Deity Favor Target Map
+Here is a full example of a valid deity json. The file _must_ be located at `data/greekfantasy/deity_favor_target_map/deity_favor_target_map.json`
+```
+{
+  "favor_target_map": {
+    "greekfantasy:centaur": {
+      "deity": "greekfantasy:poseidon",
+      "minlevel": -10,
+      "maxlevel": -3
+    },
+    "greekfantasy:gorgon": {
+      "deity": "greekfantasy:zeus",
+      "minlevel": -6,
+      "maxlevel": 10
+    },
+    "minecraft:husk": {
+      "deity": "greekfantasy:hades",
+      "minlevel": -10,
+      "maxlevel": 8
+    },
+    "minecraft:iron_golem": {
+      "deity": "greekfantasy:zeus",
+      "minlevel": -10,
+      "maxlevel": -4
+    },
+    "minecraft:zombie": {
+      "deity": "greekfantasy:hades",
+      "minlevel": -10,
+      "maxlevel": 9
+    }
+  }
+}
+```
