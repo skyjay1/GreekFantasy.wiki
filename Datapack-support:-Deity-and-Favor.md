@@ -253,7 +253,7 @@ The config file determines the following:
 * How quickly favor depletes 
 
 ## Deity Favor Target Map
-The favor target map is located at `data/greekfantasy/deity_favor_target_map/deity_favor_target_map.json`. Datapacks can provide their own implementation of this file. The format is as follows:
+The favor target map is located at `data/greekfantasy/deity_favor_target_map/deity_favor_target_map.json`. This file allows datapacks to change which mobs are hostile/neutral depending on a player's favor level. The format is as follows:
 
 `favor_target_map`: a list of mobs and some information about when they are hostile toward players
 * `"modid:entityname"`: the name of the mob. Only living entities are allowed here.
@@ -288,11 +288,6 @@ Here is a full example of a valid deity json. The file _must_ be located at `dat
       "deity": "greekfantasy:zeus",
       "minlevel": -6,
       "maxlevel": 10
-    },
-    "minecraft:husk": {
-      "deity": "greekfantasy:hades",
-      "minlevel": -10,
-      "maxlevel": 8
     },
     "minecraft:iron_golem": {
       "deity": "greekfantasy:zeus",
