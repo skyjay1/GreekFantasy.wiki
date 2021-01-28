@@ -257,13 +257,13 @@ The favor target map is located at `data/greekfantasy/deity_favor_target_map/dei
 
 `favor_target_map`: a list of mobs and some information about when they are hostile toward players
 * `"modid:entityname"`: the name of the mob. Only living entities are allowed here.
- * `deity` ("modid:deityname"): the namespaced id of the deity
- * `minlevel` (number): the lowest level of favor that will cause the mob to be hostile
- * `maxlevel` (number): the highest level of favor that will cause the mob to be hostile
+  * `deity` ("modid:deityname"): the namespaced id of the deity
+  * `minlevel` (number): the lowest level of favor that will cause the mob to be hostile
+  * `maxlevel` (number): the highest level of favor that will cause the mob to be hostile
 * Notes:
- * If a mob is normally hostile, including it in this list will cause it to be neutral when the player has a favor level outside of the given bounds
- * If a mob is normally neutral, including it in this list will cause it to be hostile when the player has a favor level inside the given bounds
- * If a mob is normally passive, including it in this list will do nothing.
+  * If a mob is normally hostile, including it in this list will cause it to be neutral when the player has a favor level outside of the given bounds
+  * If a mob is normally neutral, including it in this list will cause it to be hostile when the player has a favor level inside the given bounds
+  * If a mob is normally passive, including it in this list will do nothing.
 * Example:
 ```
 "minecraft:silverfish": {
@@ -275,7 +275,7 @@ The favor target map is located at `data/greekfantasy/deity_favor_target_map/dei
 The above example causes silverfish to _only_ be hostile when the player has a favor level with Hades of -10 to 6 (inclusive). When the player has a favor level with Hades of 7 or higher, silverfish will be neutral until attacked.
 
 ### Example Deity Favor Target Map
-Here is a full example of a valid deity json. The file _must_ be located at `data/greekfantasy/deity_favor_target_map/deity_favor_target_map.json`
+Here is a full example of a valid favor target map json. The file _must_ be located at `data/greekfantasy/deity_favor_target_map/deity_favor_target_map.json`
 ```
 {
   "favor_target_map": {
@@ -302,3 +302,8 @@ Here is a full example of a valid deity json. The file _must_ be located at `dat
   }
 }
 ```
+The above example makes the following changes:
+* Centaurs are hostile to players who have Poseidon favor level -3 or lower
+* Gorgons are hostile to players who have Zeus favor level -6 or higher (they are neutral to players who have Zeus favor level -7 or lower)
+* Iron golems are hostile to players who have Zeus favor level -4 or lower
+* Zombies are hostile to players who have Hades favor level 9 or lower (they are neutral to players who have Hades favor level 10)
