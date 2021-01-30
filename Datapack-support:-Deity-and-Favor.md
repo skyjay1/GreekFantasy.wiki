@@ -248,33 +248,47 @@ Please note that dynamically created deities are not currently supported. Users 
 Most of the favor settings are specified in the individual deity JSON files. Some settings can be tweaked in other ways.
 
 ## Config
-The config file determines the following:
+The config file (`greekfantasy-common.toml`) determines the following:
 * Whether favor depletes (tends toward zero) over time
 * How quickly favor depletes 
 
-## Deity Favor Target Map
-The favor target map is located at `data/greekfantasy/deity_favor_target_map/deity_favor_target_map.json`. This file allows datapacks to change which mobs are hostile/neutral depending on a player's favor level. The format is as follows:
+## Favor Configuration Map
+The entity favor configuration map is located at `data/greekfantasy/favor_configuration/favor_configuration.json`. This file allows datapacks to change which mobs are hostile/neutral or run away depending on a player's favor level. The format is as follows:
 
-`favor_target_map`: a list of mobs and some information about when they are hostile toward players
+`entity_favor_configuration`: a list of mobs and some information about how they use favor levels
 * `"modid:entityname"`: the name of the mob. Only living entities are allowed here.
-  * `deity` ("modid:deityname"): the namespaced id of the deity
-  * `minlevel` (number): the lowest level of favor that will cause the mob to be hostile
-  * `maxlevel` (number): the highest level of favor that will cause the mob to be hostile
+  * `hostile`: (optional) the favor range that determines when the entity is hostile towards the player
+    * `deity` ("modid:deityname"): the namespaced id of the deity
+    * `minlevel` (number): the lowest level of favor that will cause the mob to be hostile
+    * `maxlevel` (number): the highest level of favor that will cause the mob to be hostile
+  * `flee`: (optional) the favor range that determines when the entity runs away from the player
+    * `deity` ("modid:deityname"): the namespaced id of the deity
+    * `minlevel` (number): the lowest level of favor that will cause the mob to run away
+    * `maxlevel` (number): the highest level of favor that will cause the mob to run away
 * Notes:
   * If a mob is normally hostile, including it in this list will cause it to be neutral when the player has a favor level outside of the given bounds
   * If a mob is normally neutral, including it in this list will cause it to be hostile when the player has a favor level inside the given bounds
   * If a mob is normally passive, including it in this list will do nothing.
+  * The "flee" attribute does not work reliably for flying creatures
+  * `minlevel` can be greater than, less than, or equal to `maxlevel` and the correct level range will be inferred
 * Example:
 ```
 "minecraft:silverfish": {
-  "deity": "greekfantasy:hades",
-  "minlevel": -10,
-  "maxlevel": 6
+  "hostile": {
+    "deity": "greekfantasy:hades",
+    "minlevel": -10,
+    "maxlevel": 6
+  },
+  "flee": {
+    "deity": "greekfantasy:hades",
+    "minlevel": 7,
+    "maxlevel": 10
+  }
 }
 ```
 The above example causes silverfish to _only_ be hostile when the player has a favor level with Hades of -10 to 6 (inclusive). When the player has a favor level with Hades of 7 or higher, silverfish will be neutral until attacked.
 
-### Example Deity Favor Target Map
+### Example Favor Configuration Map
 Here is a full example of a valid favor target map json. The file _must_ be located at `data/greekfantasy/deity_favor_target_map/deity_favor_target_map.json`
 ```
 {
@@ -285,25 +299,43 @@ Here is a full example of a valid favor target map json. The file _must_ be loca
       "maxlevel": -3
     },
     "greekfantasy:gorgon": {
-      "deity": "greekfantasy:zeus",
-      "minlevel": -6,
-      "maxlevel": 10
+      "hostile": {
+        "deity": "greekfantasy:poseidon",
+        "minlevel": -6,
+        "maxlevel": 8
+      },
+      "flee": {
+        "deity": "greekfantasy:poseidon",
+        "minlevel": 9,
+        "maxlevel": 10
+      }
     },
     "minecraft:iron_golem": {
-      "deity": "greekfantasy:zeus",
-      "minlevel": -10,
-      "maxlevel": -4
+      "hostile": {
+        "deity": "greekfantasy:zeus",
+        "minlevel": -9,
+        "maxlevel": -4
+      },
+      "flee": {
+        "deity": "greekfantasy:zeus",
+        "minlevel": -10,
+        "maxlevel": -10
+      }
     },
     "minecraft:zombie": {
-      "deity": "greekfantasy:hades",
-      "minlevel": -10,
-      "maxlevel": 9
+      "hostile": {
+        "deity": "greekfantasy:hades",
+        "minlevel": -10,
+        "maxlevel": 9
+      }
     }
   }
 }
 ```
 The above example makes the following changes:
 * Centaurs are hostile to players who have Poseidon favor level -3 or lower
-* Gorgons are hostile to players who have Zeus favor level -6 or higher (they are neutral to players who have Zeus favor level -7 or lower)
-* Iron golems are hostile to players who have Zeus favor level -4 or lower
+* Gorgons are hostile to players who have Poseidon favor level -6 to 8 (they are neutral to players who have Zeus favor level -7 and lower or 9 and higher)
+  * Gorgons run away from players who have Poseidon favor level 9 or higher
+* Iron golems are hostile to players who have Zeus favor level -4 to -9
+  * Iron golems run away from players who have Zeus favor level -10
 * Zombies are hostile to players who have Hades favor level 9 or lower (they are neutral to players who have Hades favor level 10)
