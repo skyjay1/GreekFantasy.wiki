@@ -294,9 +294,11 @@ Here is a full example of a valid favor target map json. The file _must_ be loca
 {
   "favor_target_map": {
     "greekfantasy:centaur": {
-      "deity": "greekfantasy:poseidon",
-      "minlevel": -10,
-      "maxlevel": -3
+      "hostile": {
+        "deity": "greekfantasy:poseidon",
+        "minlevel": -10,
+        "maxlevel": -3
+      }
     },
     "greekfantasy:gorgon": {
       "hostile": {
