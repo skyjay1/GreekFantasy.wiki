@@ -5,6 +5,8 @@ Each of the gods can be fully customized! Users can tweak each deity and the man
  * [Female](#female)
  * [Left Hand item](#left-hand-item)
  * [Right Hand item](#right-hand-item)
+ * [Base](#base)
+ * [Overlay](#overlay)
  * [Favor Effects](#favor-effects)
  * [Triggered Favor Effects](#triggered-favor-effects)
  * [Mob Kill Favor Values](#mob-kill-favor-values)
@@ -17,17 +19,19 @@ Jump to [Example Deity JSON](#example-deity-json)
  * Example: `"name": "greekfantasy:zeus"`
 
 ## Enabled
-`enabled` (true/false): true if the deity is activated. When false, favor effects for the deity are ignored and it is removed from the Mirror GUI.
+`enabled` (true/false): true if the deity is activated. When false, favor effects for the deity are ignored and it is removed from the Mirror GUI. Altar blocks for a disabled deity can still be crafted and placed, but they have no use.
  * Example: `"enabled": true`
 
 ## Female
 `female` (true/false): true if the statue model is female
+ * Defaults to `false`
  * Example: `"female": false`
 
 ## Left hand item
 `left_hand` (item stack): the item held in the left hand of the altar block. Optional (defaults to empty item stack).
  * `id` ("modid:itemname"): the namespaced id of the item
  * `Count` (number): the item stack size, usually 1
+ * Defaults to `"minecraft:air"`
  * Example:
 ```
 "left_hand": { 
@@ -40,6 +44,7 @@ Jump to [Example Deity JSON](#example-deity-json)
 `right_hand` (item stack): the item held in the right hand of the altar block. Optional (defaults to empty item stack).
  * `id` ("modid:itemname"): the namespaced id of the item
  * `Count` (number): the item stack size, usually 1
+ * Defaults to `"minecraft:air"`
  * Example: 
 ```
 "right_hand": { 
@@ -47,6 +52,18 @@ Jump to [Example Deity JSON](#example-deity-json)
   "Count": 0 
 }
 ```
+
+## Base
+`base` ("modid:itemname"): the namespaced id of the block used for the deity altar
+ * Defaults to `"greekfantasy:polished_marble_slab"`
+ * Example: `"base": "minecraft:quartz_slab"`
+
+## Overlay
+`overlay` ("string"): the stone texture to overlay on the statue block
+ * The overlay value is used to locate a file at `greekfantasy/textures/entity/statue/[overlay].png`
+  * Accepted values are `"limestone"`, `"marble"`, `"wood"` or `"none"` (`"none"` disables the stone texture overlay)
+ * Defaults to `"marble"`
+ * Example: `"overlay": "wood"`
 
 ## Favor effects
 `effects` (array): the random effects this deity can give players
@@ -169,6 +186,7 @@ Here is a full example of a valid deity json, this one located at `data/greekfan
 {
   "name": "greekfantasy:hades",
   "female": false,
+  "enabled": true,
   "left_hand": {
     "id": "minecraft:skeleton_skull",
     "Count": 1
@@ -177,6 +195,8 @@ Here is a full example of a valid deity json, this one located at `data/greekfan
     "id": "minecraft:air",
     "Count": 0
   },
+  "base": "minecraft:polished_blackstone_slab",
+  "overlay": "none",
   "effects": [
     {
       "potion": {
@@ -257,7 +277,23 @@ Here is a full example of a valid deity json, this one located at `data/greekfan
   }
 }
 ```
-Please note that dynamically created deities are not currently supported. Users can only customize the existing deity files.
+Please note that dynamically created deities are not currently supported. Users can only customize the existing deity files:
+ * `aphrodite.json`
+ * `apollo.json`
+ * `ares.json`
+ * `artemis.json`
+ * `athena.json`
+ * `demeter.json`
+ * `dionysus.json`
+ * `hades.json`
+ * `hecate.json`
+ * `hephaestus.json`
+ * `hera.json`
+ * `hermes.json`
+ * `hestia.json`
+ * `persephone.json`
+ * `poseidon.json`
+ * `zeus.json`
 
 # Favor
 Most of the favor settings are specified in the individual deity JSON files. Some settings can be tweaked in other ways.
