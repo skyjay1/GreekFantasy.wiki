@@ -301,7 +301,7 @@ The entity favor configuration map is located at `data/greekfantasy/favor_config
   }
 }
 ```
-The above example causes silverfish to _only_ be hostile when the player has a favor level with Hades of -10 to 6 (inclusive). When the player has a favor level with Hades of 7 or higher, silverfish will be neutral until attacked.
+The above example causes silverfish to _only_ be hostile when the player has a favor level with Hades of -10 to 6 (inclusive). When the player has a favor level with Hades of 7 or higher, silverfish will be neutral until attacked. Finally, silverfish will run away from players who have a favor level with Hades of 7 or higher.
 
 ### Example Favor Configuration Map
 Here is a full example of a valid favor target map json. The file _must_ be located at `data/greekfantasy/deity_favor_target_map/deity_favor_target_map.json`
