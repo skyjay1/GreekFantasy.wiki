@@ -10,6 +10,8 @@ Each of the gods can be fully customized! Users can tweak each deity and the man
  * [Mob Kill Favor Values](#mob-kill-favor-values)
  * [Item Offering Favor Values](#item-offering-favor-values)
 
+Jump to [Example Deity JSON](#example-deity-json)
+
 ## Deity name
 `name` ("modid:deityname"): the namespaced id of the deity. Must be unique. Used for translation, texture, and altar block
  * Example: `"name": "greekfantasy:zeus"`
