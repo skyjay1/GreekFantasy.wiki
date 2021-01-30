@@ -8,7 +8,7 @@ Each of the gods can be fully customized! Users can tweak each deity and the man
  * [Favor Effects](#favor-effects)
  * [Triggered Favor Effects](#triggered-favor-effects)
  * [Mob Kill Favor Values](#mob-kill-favor-values)
- * [Item Offering Favor Values](item-offering-favor-values)
+ * [Item Offering Favor Values](#item-offering-favor-values)
 
 ## Deity name
 `name` ("modid:deityname"): the namespaced id of the deity. Must be unique. Used for translation, texture, and altar block
