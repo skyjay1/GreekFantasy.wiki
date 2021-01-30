@@ -1,11 +1,24 @@
 # Deity
 Each of the gods can be fully customized! Users can tweak each deity and the manner in which players earn favor by using a datapack. This is done by providing a datapack with customized JSON files for each deity. The JSON file must specify:
+ * [Deity name](#deity-name) (Required)
+ * [Enabled](#enabled) (Required)
+ * [Female](#female)
+ * [Left Hand item](#left-hand-item)
+ * [Right Hand item](#right-hand-item)
+ * [Favor Effects](#favor-effects)
+ * [Triggered Favor Effects](#triggered-favor-effects)
+ * [Mob Kill Favor Values](#mob-kill-favor-values)
+ * [Item Offering Favor Values](item-offering-favor-values)
 
 ## Deity name
 `name` ("modid:deityname"): the namespaced id of the deity. Must be unique. Used for translation, texture, and altar block
  * Example: `"name": "greekfantasy:zeus"`
 
-## Gender
+## Enabled
+`enabled` (true/false): true if the deity is activated. When false, favor effects for the deity are ignored and it is removed from the Mirror GUI.
+ * Example: `"enabled": true`
+
+## Female
 `female` (true/false): true if the statue model is female
  * Example: `"female": false`
 
