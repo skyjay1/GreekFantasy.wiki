@@ -284,6 +284,7 @@ The entity favor configuration map is located at `data/greekfantasy/favor_config
   * If a mob is normally hostile, including it in this list will cause it to be neutral when the player has a favor level outside of the given bounds
   * If a mob is normally neutral, including it in this list will cause it to be hostile when the player has a favor level inside the given bounds
   * If a mob is normally passive, including it in this list will do nothing.
+  * The deity in the "hostile" tag does not need to match the deity in the "flee" tag
   * The "flee" attribute does not work reliably for flying creatures
   * `minlevel` can be greater than, less than, or equal to `maxlevel` and the correct level range will be inferred
 * Example:
@@ -304,10 +305,10 @@ The entity favor configuration map is located at `data/greekfantasy/favor_config
 The above example causes silverfish to _only_ be hostile when the player has a favor level with Hades of -10 to 6 (inclusive). When the player has a favor level with Hades of 7 or higher, silverfish will be neutral until attacked. Finally, silverfish will run away from players who have a favor level with Hades of 7 or higher.
 
 ### Example Favor Configuration Map
-Here is a full example of a valid favor target map json. The file _must_ be located at `data/greekfantasy/deity_favor_target_map/deity_favor_target_map.json`
+Here is a full example of a valid favor target map json. The file _must_ be located at `data/greekfantasy/favor_configuration/favor_configuration.json`
 ```
 {
-  "favor_target_map": {
+  "entity_favor_configuration": {
     "greekfantasy:centaur": {
       "hostile": {
         "deity": "greekfantasy:poseidon",
