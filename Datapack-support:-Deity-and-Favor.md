@@ -164,7 +164,7 @@ Example:
       },
       "minlevel": 5,
       "maxlevel": 10,
-      "mincooldown": 7400
+      "mincooldown": 70
     }
   }
 ]
@@ -242,7 +242,7 @@ Here is a full example of a valid deity json, this one located at `data/greekfan
         },
         "minlevel": 1,
         "maxlevel": 10,
-        "mincooldown": 6100
+        "mincooldown": 60
       }
     },
     {
@@ -259,7 +259,7 @@ Here is a full example of a valid deity json, this one located at `data/greekfan
         },
         "minlevel": 5,
         "maxlevel": 10,
-        "mincooldown": 7400
+        "mincooldown": 74
       }
     }
   ],
@@ -306,6 +306,7 @@ The config file (`greekfantasy-common.toml`) determines the following:
 ## Favor Configuration Map
 The entity favor configuration map is located at `data/greekfantasy/favor_configuration/favor_configuration.json`. This file allows datapacks to change which mobs are hostile/neutral or run away depending on a player's favor level. The format is as follows:
 
+### Entity Favor Configuration
 `entity_favor_configuration`: a list of mobs and some information about how they use favor levels
 * `"modid:entityname"`: the name of the mob. Only living entities are allowed here.
   * `hostile`: (optional) the favor range that determines when the entity is hostile towards the player
