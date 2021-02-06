@@ -231,3 +231,5 @@ The above example makes the following changes:
   * Players with Dionysus level -2 or lower have a chance to be given Nausea effect when drinking a potion
   * Players with Artemis level 6 or higher have a chance to shoot arrows with +75% damage
   * Players with Hestia level -1 or lower cannot trade with villagers
+
+For more information, see [Datapack support: Deity](https://github.com/skyjay1/GreekFantasy/wiki/Datapack-support:-Deity)
