@@ -1,6 +1,19 @@
 # Favor
 Most of the favor settings are specified in the individual deity JSON files. Some settings can be tweaked in other ways.
 
+## Command
+The `/favor` command can be used to query or modify favor amounts. It has the following uses:
+* `/favor add <targets> <deity> <amount> [levels|points]`
+* `/favor set <targets> <deity> <amount> [levels|points]`
+* `/favor set <targets> enabled (true|false)`
+* `/favor set <targets> cooldown <amount>`
+* `/favor query <target> <deity> [levels|points]`
+* `/favor query <target> enabled`
+
+`<deity>` is the namespaced id of a deity such as `"greekfantasy:hades"`
+
+Setting favor enabled to `false` will prevent favor from changing and favor effects will not run for the specified player(s). 
+
 ## Config
 The config file (`greekfantasy-common.toml`) determines the following:
 * Whether favor depletes (tends toward zero) over time
