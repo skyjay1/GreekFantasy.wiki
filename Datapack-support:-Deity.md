@@ -71,6 +71,7 @@ Jump to [Example Deity JSON](#example-deity-json)
    * `minlevel` (number): the minimum favor level of the player for the effect to be chosen
    * `maxlevel` (number): the maximum favor level of the player for the effect to be chosen
    * `mincooldown` (number): the minimum number of ticks to wait after choosing this effect before choosing another effect
+   * `biome` ("TYPE" or "namespace:id") (optional): if present, the player must be in given biome in order for the effect to apply. Use either a BiomeDictionary type (such as `WATER` or `PLAINS`) or a namespaced biome id (such as `"minecraft:birch_forest"`)
  * Depending on the effect, you must specify _one_ of the following tags:
    * `potion` (potion effect instance): a potion effect to give to the player
      * ~~`Id` (number): the byte id of the potion effect~~ _Deprecated; use `Potion` instead_
