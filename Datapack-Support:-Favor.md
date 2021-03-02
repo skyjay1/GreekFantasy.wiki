@@ -9,6 +9,7 @@ The `/favor` command can be used to query or modify favor amounts. It has the fo
 * `/favor set <targets> cooldown <amount>`
 * `/favor query <target> <deity> [levels|points]`
 * `/favor query <target> enabled`
+* `/favor cap <target> <deity> <min> <max> [levels|points]`
 
 `<deity>` is the namespaced id of a deity such as `"greekfantasy:hades"`
 
@@ -34,11 +35,11 @@ The entity favor configuration map is located at `data/greekfantasy/favor_config
     * `minlevel` (number): the lowest level of favor that will cause the mob to run away
     * `maxlevel` (number): the highest level of favor that will cause the mob to run away
 * Notes:
-  * If a mob is normally hostile, including it in this list will cause it to be neutral when the player has a favor level outside of the given bounds
-  * If a mob is normally neutral, including it in this list will cause it to be hostile when the player has a favor level inside the given bounds
-  * If a mob is normally passive, including it in this list will do nothing.
+  * If a mob is normally hostile, including a "hostile" tag will cause it to be neutral when the player has a favor level outside of the given bounds
+  * If a mob is normally neutral, including a "hostile" tag will cause it to be hostile when the player has a favor level inside the given bounds
+  * If a mob is normally passive, including a "hostile" tag will do nothing.
   * The deity in the "hostile" tag does not need to match the deity in the "flee" tag
-  * The "flee" attribute does not work reliably for flying creatures
+  * The "flee" attribute does not work reliably for flying creatures and only semi-works for passive creatures
   * `minlevel` can be greater than, less than, or equal to `maxlevel` and the correct level range will be inferred
 * Example:
 ```
@@ -60,9 +61,11 @@ The entity favor configuration map is located at `data/greekfantasy/favor_config
 The above example causes silverfish to _only_ be hostile when the player has a favor level with Hades of -10 to 6 (inclusive). When the player has a favor level with Hades of 7 or higher, silverfish will be neutral until attacked. Finally, silverfish will run away from players who have a favor level with Hades of 7 or higher.
 
 ### Enchantment Favor Configuration
-`enchantment_favor_configuration`: a list of mobs and some information about how they use favor levels
-* `"modid:enchantmentname"`: the name of the enchantment. Only some enchantments can configured.
-  * Accepted values: `"lord_of_the_sea_enchantment"`, `"flying_enchantment"`, `"fireflash_enchantment"`, `"daybreak_enchantment"`
+Changes how some items are given to altars and the enchantments or items that are given in return.
+
+`enchantment_favor_configuration`: a list of enchantments and some information about how they correspond to favor levels
+* `"modid:enchantmentname"`: the name of the enchantment. Only some enchantments can be configured.
+  * Accepted values: `"lord_of_the_sea_enchantment"`, `"flying_enchantment"`, `"fireflash_enchantment"`, `"daybreak_enchantment"`, `"raising_enchantment"`, `"apollo_bow"`, `"artemis_bow"`
   * The enchantment name is followed by a favor range:
     * `deity` ("modid:deityname"): the namespaced id of the deity
     * `minlevel` (number): the lowest level of favor that will cause the mob to be hostile
