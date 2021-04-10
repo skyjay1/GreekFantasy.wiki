@@ -9,6 +9,7 @@ Each of the gods can be fully customized! Users can tweak each deity and the man
  * [Overlay](#overlay)
  * [Favor Effects](#favor-effects)
  * [Triggered Favor Effects](#triggered-favor-effects)
+ * [Special Favor Effects](#special-favor-effects)
  * [Mob Kill Favor Values](#mob-kill-favor-values)
  * [Item Offering Favor Values](#item-offering-favor-values)
 
@@ -171,6 +172,33 @@ Example:
 ]
 ```
 
+## Special Favor Effects
+`special_effects`: a list of special favor effects. These are more powerful but less customizable abilities that each god or goddess can perform.
+
+Each entry has the following:
+* `minlevel` (number): the lowest level of favor that will cause the effect
+* `maxlevel` (number): the highest level of favor that will cause the effect
+* `chance` (number): the percent chance for the effect to trigger [0.0-1.0]
+* `level_multiplier` (number): the additional percent chance per level for the effect to trigger [0.0-1.0]
+* `mincooldown` (number): the number of ticks to wait before applying another effect
+* `multiplier` (number): (optional) used by some effect types, as shown below
+* `potion` (potion effect instance): (optional) used by some effect types, as shown below
+   * `Potion` ("modid:potionname"): the potion effect
+   * `Amplifier` (number): the potion effect level
+   * `Duration` (number): the length of the potion effect in ticks
+* `type` ("string"): the special effect type. Acceptable values are:
+  * `"arrow_damage_multiplier"`: adds or removes damage from arrows shot by a player _(Requires `multiplier` tag)_
+  * `"breeding_offspring_multiplier"`: adds or removes offspring when the player breeds animals _(Requires `multiplier` tag)_
+  * `"combat_start_effect"`: adds a potion effect when the player begins fighting _(Requires `potion` tag)_
+  * `"crop_growth_multiplier"`: adds or removes growth stages of crops in a 6 block radius _(Requires `multiplier` tag)_
+  * `"crop_harvest_multiplier"`: adds or removes drops when harvesting crops _(Requires `multiplier` tag)_
+  * `"potion_bonus_length"`: adds (_does not remove_) time to potion effects _(Requires `multiplier` tag)_
+  * `"potion_bonus_effect"`: adds a potion effect when the player drinks a potion _(Requires `potion` tag)_
+  * `"mining_autosmelt"`: automatically smelts ores when mining
+  * `"mining_cancel_ores"`: turns ores into cobblestone when mining
+  * `"trading_cancel"`: prevents the player from trading with villagers
+  * `"xp_multiplier"`: adds or removes experience when picking up XP orbs _(Requires `multiplier` tag)_
+
 ## Mob kill Favor values
 `kill_favor_map` (map): a set of entity ids and the favor value of each one when killed
 * Entries should have the format `"modid:entityname": number`
@@ -262,6 +290,25 @@ Here is a full example of a valid deity json, this one located at `data/greekfan
         "maxlevel": 10,
         "mincooldown": 74
       }
+    }
+  ],
+  "special_effects": [
+    {
+      "type": "crop_harvest_multiplier",
+      "multiplier": 0.75,
+      "minlevel": 2,
+      "maxlevel": 10,
+      "chance": 0.10,
+      "level_multiplier": 0.05,
+      "mincooldown": 80
+    },
+    {
+      "type": "mining_autosmelt",
+      "minlevel": 4,
+      "maxlevel": 10,
+      "chance": 0.09,
+      "level_multiplier": 0.06,
+      "mincooldown": 90
     }
   ],
   "kill_favor_map": {
