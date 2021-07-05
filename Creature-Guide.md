@@ -66,10 +66,9 @@ _Texture by dandmaster1_
 [Return to top](#creature-list)
 
 ## Baby Spider
-* (Hostile) identical to a regular cow except for the part where it tries to eat you
-* 10 health, 1 attack
-* Has deranged red eyes
-* Spends most of its time running aimlessly until it starves to death
+* (Hostile) miniature spider - that's all
+* 4 health, 1 attack
+* Spends most of its time running aimlessly
 * Attacks: hits the player for a small amount of damage
 * Spawns: 
   * 40% chance to spawn when a player throws a Web Ball
