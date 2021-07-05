@@ -1,6 +1,7 @@
 # Creature List
 The _Greek Fantasy_ mod adds dozens of interesting creatures to your world. See below for a complete list:
 * [Ara](#ara)
+* [Arachne](#arachne)
 * [Arion](#arion)
 * [Centaur](#centaur)
 * [Cerastes](#cerastes)
@@ -18,6 +19,7 @@ The _Greek Fantasy_ mod adds dozens of interesting creatures to your world. See 
 * [Gigante](#gigante)
 * [Gorgon](#gorgon)
 * [Harpy](#harpy)
+* [Hydra](#hydra)
 * [Mad Cow](#mad-cow)
 * [Minotaur](#minotaur)
 * [Naiad](#naiad)
@@ -42,14 +44,36 @@ The _Greek Fantasy_ mod adds dozens of interesting creatures to your world. See 
 
 [Return to top](#creature-list)
 
+## Arachne
+* (Miniboss) The Spider Queen who was cursed by Athena long ago
+* 80 health, 4.5 attack
+* Attacks: throws Web Balls to ensnare its enemies
+* Spawns: in marble dungeons underground
+* Drops: String, Golden String, Web Ball, Spider Banner Pattern, Silkstep enchantment
+
+[Return to top](#creature-list)
+
 ## Arion
 * (Passive) A golden horse that is incredibly fast
 * Average 30 more health than a horse
 * Healed with gold items (see item tag `arion_food`)
 * Spawns: when a tamed horse is given an enchanted golden apple
-* Drops: none (WIP)
+* Drops: gold, leather
 
 _Texture by dandmaster1_
+
+[Return to top](#creature-list)
+
+## Baby Spider
+* (Hostile) identical to a regular cow except for the part where it tries to eat you
+* 10 health, 1 attack
+* Has deranged red eyes
+* Spends most of its time running aimlessly until it starves to death
+* Attacks: hits the player for a small amount of damage
+* Spawns: 
+  * 40% chance to spawn when a player throws a Web Ball
+  * 100% chance to spawn when an Arachne throws a Web Ball
+* Drops: 50% chance for spider drops, 50% chance to drop nothing
 
 [Return to top](#creature-list)
 
@@ -286,6 +310,16 @@ _Textures by Beau The Moose_
 * Drops: feathers, magic feathers (used for the Bag of Wind and Winged Sandals)
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/harpies.png)
+
+[Return to top](#creature-list)
+
+## Hydra
+* (Miniboss) Vicious many-headed snake. The only way to keep its heads from growing back is to burn them with fire.
+* Each head has 22 health and 6 attack
+* The Hydra heals constantly as long as it has at least 1 head
+* If a head is killed without fire, it grows back along with a new head (maximum of 10 heads)
+* Spawns: in desert and savanna biomes
+* Drops: Poison Spear, Poison Arrows
 
 [Return to top](#creature-list)
 
