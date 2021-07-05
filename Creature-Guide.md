@@ -3,6 +3,7 @@ The _Greek Fantasy_ mod adds dozens of interesting creatures to your world. See 
 * [Ara](#ara)
 * [Arachne](#arachne)
 * [Arion](#arion)
+* [Baby Spider](#baby-spider)
 * [Centaur](#centaur)
 * [Cerastes](#cerastes)
 * [Cerberus (Boss)](#cerberus)
