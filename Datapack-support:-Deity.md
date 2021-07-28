@@ -190,6 +190,7 @@ Each entry has the following:
   * `"arrow_damage_multiplier"`: adds or removes damage from arrows shot by a player _(Requires `multiplier` tag)_
   * `"breeding_offspring_multiplier"`: adds or removes offspring when the player breeds animals _(Requires `multiplier` tag)_
   * `"combat_start_effect"`: adds a potion effect when the player begins fighting _(Requires `potion` tag)_
+  * `"combat_summon_makhai"`: spawns Makhai when the player begins fighting
   * `"crop_growth_multiplier"`: adds or removes growth stages of crops in a 6 block radius _(Requires `multiplier` tag)_
   * `"crop_harvest_multiplier"`: adds or removes drops when harvesting crops _(Requires `multiplier` tag)_
   * `"potion_bonus_length"`: adds (_does not remove_) time to potion effects _(Requires `multiplier` tag)_
@@ -217,12 +218,10 @@ Here is a full example of a valid deity json, this one located at `data/greekfan
   "female": false,
   "enabled": true,
   "left_hand": {
-    "id": "minecraft:skeleton_skull",
-    "Count": 1
+    "id": "minecraft:skeleton_skull"
   },
   "right_hand": {
-    "id": "minecraft:air",
-    "Count": 0
+    "id": "minecraft:air"
   },
   "base": "minecraft:polished_blackstone_slab",
   "overlay": "none",
