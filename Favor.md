@@ -145,4 +145,8 @@ The above example makes the following changes:
 * Enchantment Favor Configuration:
   * The "Lord of the Sea" enchantment can only be used by players who have Poseidon favor level 10. The enchantment is added to a Trident by giving the item to an Altar to Poseidon at favor level 10.
 
-For more information, see [Datapack support: Deity](https://github.com/skyjay1/GreekFantasy/wiki/Datapack-support:-Deity)
+For more information, see [Datapack support: Deity](https://github.com/skyjay1/GreekFantasy/wiki/Deity)
+
+### Golden Apple of Discord
+The Golden Apple of Discord can be given to an altar to Aphrodite, Athena, or Hera. The player gains favor with their chosen deity and loses favor with the other two.
+`apple_of_discord` (number): The amount of favor to give or remove
