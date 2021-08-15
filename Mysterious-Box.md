@@ -10,7 +10,7 @@ For a mysterious box function, the `@p` indicates the player who opened the box 
 ## Example
 Here is a full example of a valid mysterious box function file, this one located at `data/greekfantasy/functions/mysterious_box/instant_death.mcfunction`
 ```
-# This function instantly kills the player and spawns diamonds where they died
+# This function instantly kills the player and spawns diamonds at the location of the box
 summon minecraft:item ~ ~ ~ {Item:{id:"minecraft:diamond",Count:50}}
 kill @p
 ```
