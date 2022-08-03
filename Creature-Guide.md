@@ -1,45 +1,5 @@
 # Creature List
 The _Greek Fantasy_ mod adds dozens of interesting creatures to your world. See below for a complete list:
-* [Ara](#ara)
-* [Arachne (Miniboss)](#arachne)
-* [Arion](#arion)
-* [Baby Spider](#baby-spider)
-* [Bronze Bull (Boss)](#bronze-bull)
-* [Centaur](#centaur)
-* [Cerastes](#cerastes)
-* [Cerberus (Boss)](#cerberus)
-* [Charybdis (Boss)](#charybdis)
-* [Circe (Miniboss)](#circe)
-* [Cyclopes](#cyclopes)
-* [Cyprian](#cyprian)
-* [Drakaina](#drakaina)
-* [Dryad](#dryad)
-* [Elpis](#elpis)
-* [Empusa](#empusa)
-* [Fury](#fury)
-* [Geryon (Boss)](#geryon)
-* [Giant Boar (Miniboss)](#giant-boar)
-* [Gigante](#gigante)
-* [Golden Ram](#golden-ram)
-* [Gorgon](#gorgon)
-* [Harpy](#harpy)
-* [Hydra](#hydra)
-* [Lampad](#lampad)
-* [Mad Cow](#mad-cow)
-* [Makhai](#makhai)
-* [Minotaur](#minotaur)
-* [Naiad](#naiad)
-* [Nemean Lion (Miniboss)](#nemean-lion)
-* [Orthus](#orthus)
-* [Pegasus](#pegasus)
-* [Python (Miniboss)](#python)
-* [Satyr](#satyr)
-* [Shade](#shade)
-* [Siren](#siren)
-* [Sparti](#sparti)
-* [Talos (Boss)](#talos)
-* [Unicorn](#unicorn)
-* [Whirl](#whirl)
 
 ## Ara
 * (Neutral until attacked) Women cursed to have their hearts turn to flint
@@ -76,6 +36,18 @@ _Texture by dandmaster1_
 
 [Return to top](#creature-list)
 
+## Automaton
+* (Passive toward player, hostile toward monsters) Friendly version of the Talos.
+* 210 health, 9 attack
+* Follows players that are holding a bronze ingot
+* Attacks: arrow storm or melee attack
+* Spawns: built by placing a bronze block on top of an ichor-infused gearbox
+* Drops: copper, ichor-infused gears
+
+![Ara](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/ara.png)
+
+[Return to top](#creature-list)
+
 ## Baby Spider
 * (Hostile) miniature spider - that's all
 * 4 health, 1 attack
@@ -96,8 +68,8 @@ _Texture by dandmaster1_
 * 4 health, 1 attack
 * Spends most of its time running aimlessly
 * Attacks: hits the player for a small amount of damage
-* Spawns: when a 2x2 of gold blocks is built with 2 ichor-infused blocks on the sides
-* Drops: gold, ichor, fiery gear (used for Achilles armor which gives 25% projectile immunity per piece)
+* Spawns: when a 2x2 of copper blocks is built with 2 bronze blocks on the sides
+* Drops: gold, ichor, ichor-infused gear (used for Hellenic armor which gives projectile immunity from the front)
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/bronze_bull.png)
 
@@ -110,6 +82,7 @@ _Texture by dandmaster1_
 * Centaurs have a 66% chance to spawn with a bow and quiver
 * Attacks: with a bow if it has one, otherwise with melee
 * Spawns: in plains and taiga areas
+* Trades: gives Quest items in exchange for blank paper or other quest items
 * Drops: leather, arrows
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/centaurs.png)
@@ -141,7 +114,7 @@ _Texture by dandmaster1_
 * Spawns: when an Orthus head is dropped into a 2x2 of lava surrounded by a 4x4 of blackstone (see block tag `valid_cerberus_frame`)
   * The lava will turn to magma
   * The corner blocks are optional
-* Drops: cerberus head, fiery hide (used for the Helm of Darkness)
+* Drops: cerberus head, avernal hide (used for the Helm of Darkness)
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/cerberus.png)
 
@@ -178,7 +151,7 @@ _Texture by dandmaster1_
 * Runs away from creatures that are named "Nobody"
 * Attacks: hits the player with high knockback
 * Spawns: in mountain areas
-* Drops: styxian shard (used for the Helm of Darkness)
+* Drops: bronze nuggets, clubs
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/cyclopes.png)
 
@@ -259,7 +232,7 @@ _Textures by Beau The Moose_
   * Melee attack when lifesteal is on cooldown
 * Spawns: in most overworld biomes
   * Only spawns at night. Dies during the day.
-* Drops: fiery bat wing (used to tame Orthus), cursed hair (used for Cursed Bow, Golden Apple Sapling, Greek Fire)
+* Drops: avernal wing (used to tame Orthus), avernal hair (used for Cursed Bow, Bident, Greek Fire)
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/empusa.png)
 
@@ -274,7 +247,7 @@ _Textures by Beau The Moose_
   * Shoots curses at the player. Curses apply a negative potion effect at random
   * Melee attack when Curse is on cooldown
 * Spawns: in the nether
-* Drops: fiery bat wing (used to tame Orthus)
+* Drops: avernal wing (used to tame Orthus), avernal shards (used for Helm of Darkness)
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/fury.png)
 
@@ -300,7 +273,7 @@ _Textures by Beau The Moose_
 * 80 health, 6 attack
 * Attacks: hits the player with high knockback
 * Spawns: when a hoglin is given a poisonous potato _outside of the nether_ (see item tag `giant_boar_trigger`)
-* Drops: porkchops, boar ear (used for Wand of the Swine and Potion of the Swine), boar tusk (used for Ivory Sword)
+* Drops: porkchops, boar ear (used for Wand of Circe and Curse of Circe Potion), boar tusk (used for Ivory Sword)
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/giant_boar.png)
 
@@ -314,7 +287,7 @@ _Textures by Beau The Moose_
 * 25% chance to spawn with a wooden club; 25% chance to spawn with a stone club; 50% chance to spawn without a club
 * The Gigante head can be worn over the players head
 * Attacks: hits the player with high knockback
-* Spawns: in mountain areas
+* Spawns: in mountain areas and snowy plains
 * Drops: gigante head
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/gigante.png)
@@ -325,7 +298,7 @@ _Textures by Beau The Moose_
 * (Neutral until attacked) Special sheep with the legendary golden fleece
 * 20 health, 3 attack
 * When sheared, turns into a yellow sheep and drops Golden Fleece (used to make Totem of Undying)
-* Spawns: as a favor effect from Hera, or 5% chance to replace a yellow sheep that spawns
+* Spawns: as a favor effect from Hera, or when dragons breath is fed to a yellow sheep
 * Drops: sheep drops, horn (does not drop fleece when killed)
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/golden_ram.png)
@@ -344,7 +317,7 @@ _Textures by Beau The Moose_
 * Attacks: with a bow if it has one, otherwise with melee
 * Spawns: in most overworld biomes
   * Only spawns at night
-* Drops: snakeskin (used for the Healing Rod), snake fang (used for poison tipped arrows), gorgon blood (drink)
+* Drops: snakeskin (used for the Staff of Healing), deadly fang (used for poison tipped arrows and snakeskin armor), gorgon blood (drink)
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/gorgons.png)
 
@@ -357,7 +330,7 @@ _Textures by Beau The Moose_
 * Usually returns to its nest after a fight
 * Attacks: scratches the player with its claws
 * Spawns: in harpy nests found in most overworld biomes, and sometimes in desert areas
-* Drops: feathers, magic feathers (used for the Bag of Wind and Winged Sandals)
+* Drops: feathers, avernal feathers (used for the Bag of Wind and Winged Sandals)
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/harpies.png)
 
@@ -368,7 +341,7 @@ _Textures by Beau The Moose_
 * Each head has 22 health and 6 attack
 * The Hydra heals constantly as long as it has at least 1 head
 * If a head is killed without fire, it grows back along with a new head (maximum of 10 heads)
-* Items that can light the head on fire to prevent it from growing: Cursed Bow, Bow of Apollo, flint-and-steel, Flame Aspect weapon
+* Items that can light the head on fire to prevent it from growing: Avernal Bow, Bow of Apollo, flint-and-steel, Flame or Fire Aspect weapon
 * Spawns: in desert and savanna biomes
 * Drops: Poison Spear, Poison Arrows
 
@@ -456,7 +429,7 @@ _Textures by Beau The Moose_
 * Takes suffocating damage while being ridden by a player
 * Attacks: melee attack
 * Spawns: in deserts in Lion Dens. Can also spawn when an Ocelot with the Strength potion effect is hit by lightning.
-* Drops: Nemean Lion Hide (56% chance to prevent projectile damage)
+* Drops: Nemean Lion Hide (prevents projectile damage from behind)
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/nemean_lion2.png)
 
@@ -465,7 +438,7 @@ _Textures by Beau The Moose_
 ## Orthus
 * (Hostile) Two-headed dog from the underworld
 * 24 health, 4 attack
-* Can be tamed with fiery bat wing (see item tag `orthus_food`)
+* Can be tamed with avernal wing (see item tag `orthus_food`)
 * Its four red eyes glow in the dark
 * The orthus head can be worn on top of the player's head
 * Attacks: jumping melee attack and fire-breath attack
@@ -540,7 +513,7 @@ _Textures by Beau The Moose_
 * 24 health, 3 attack
 * Attacks:
   * Charms the player by singing
-  * While charmed, players within 24 blocks are forced to move toward the siren.
+  * While charmed, players within 12 blocks are given the slow swim effect.
   * While charming, the Siren's attack damage is multiplied by 200%
 * Spawns: in ocean areas
 * Drops: pufferfish
@@ -568,12 +541,12 @@ _Textures by Beau The Moose_
 * Resists 62% of damage
 * Hostile toward iron golems
 * Does not wander around (only moves when attacking)
-* The spawn animation was made in less than an hour using [math](https://github.com/skyjay1/GreekFantasy/blob/master/src/main/java/greekfantasy/client/render/model/TalosModel.java#L125-L133)
+* The spawn animation was made in less than an hour using [math](https://github.com/skyjay1/GreekFantasy/blob/master/src/main/java/greekfantasy/client/render/model/TalosModel.java)
 * Attacks:
   * Arrow barrage for 4 seconds
   * Melee attack when arrow barrage is on cooldown
-* Spawns: when a player places an ichor-infused block on top of a 3x2 of gold blocks
-* Drops: gold, arrows, Talos Heart (used for Palladium), ichor (used for Ambrosia, Thunderbolt, ichor-infused block)
+* Spawns: when a player places a bronze block on top of a 3x2 of copper blocks
+* Drops: coppper, arrows, Talos Heart (used for Palladium), ichor (used for Ambrosia, Thunderbolt, ichor-infused block)
 
 ![](https://raw.githubusercontent.com/skyjay1/img/master/greekfantasy/talos1.png)
 
