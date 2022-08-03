@@ -1,5 +1,5 @@
 # Introduction
-Users can change or add their own panflute songs using datapacks. This is done by providing a datapack with a JSON file for the song that is added or changed. The JSON file must be located at `data/modid/songs/song_name.json`. The JSON file must specify:
+Users can change or add their own songs using datapacks. This is done by providing a datapack with a JSON file for the song that is added or changed. The JSON file must be located at `data/[modid]/songs/[song_name].json`. The JSON file must specify:
 
 ## Name
 `name` ("translation.key"): text containing either the name of the song or a translation key to the name of the song
@@ -14,10 +14,6 @@ Users can change or add their own panflute songs using datapacks. This is done b
 ## Speed
 `interval` (number) the number of ticks between playing each note
 * Example: `"interval": 5` (results in 20/5=4 notes per second)
-
-## Length
-`length` (number): the number of notes in the song. If either of the note arrays is shorter than this number, no notes will be played.
-* Example: `"length": 32`
 
 ## Treble
 `treble` (array): all of the notes to play at full volume. Values are 0-24. Notes with a value of 0 will not be played.
@@ -34,7 +30,6 @@ Here is a full example of a valid song JSON, this one located at `data/greekfant
   "name": "song.the_worst_song.name",
   "credits": "Me, Myself, and I",
   "interval": 2,
-  "length": 32,
   "treble": [
     0,0,0,0, 11,11,11,11, 15,15,15,15, 17,17,17,17, 20,20,20,20, 22,22,22,22, 24,24,24,24, 0,0,0,0
   ],
