@@ -15,6 +15,11 @@ Users can change or add their own songs using datapacks. This is done by providi
 `interval` (number) the number of ticks between playing each note
 * Example: `"interval": 5` (results in 20/5=4 notes per second)
 
+## Length
+`length` (number) the number of notes in whichever array is longer (treble or bass)
+* Example: `"length": 126`
+* **Optional** in 1.18+
+
 ## Treble
 `treble` (array): all of the notes to play at full volume. Values are 0-24. Notes with a value of 0 will not be played.
 * Example: `"treble": [ 0,0,0,0, 11,15,17,0, 11,15,17,0, 11,15,17,22, 20,0,17,18, 17,13,10,0, 8,10,13,10, 0,0,0,0 ]`
@@ -30,6 +35,7 @@ Here is a full example of a valid song JSON, this one located at `data/greekfant
   "name": "song.the_worst_song.name",
   "credits": "Me, Myself, and I",
   "interval": 2,
+  "length": 32,
   "treble": [
     0,0,0,0, 11,11,11,11, 15,15,15,15, 17,17,17,17, 20,20,20,20, 22,22,22,22, 24,24,24,24, 0,0,0,0
   ],
